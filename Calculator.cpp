@@ -1,8 +1,8 @@
 /*
  * Calculator.cpp
  *
- * Date: [Enter date]
- * Author: [Your Name]
+ * Date: Sep 13, 2026
+ * Author: Kailem Conow
  *
 
  */
